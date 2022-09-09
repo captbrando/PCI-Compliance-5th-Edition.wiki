@@ -1,11 +1,21 @@
 Here's a list of links, by chapter!
 
-* Chapter 1
-  * Link 1
-  * link 2
+* Chapter 1 - _About PCI DSS and This Book_
+  * Just an intro chapter - no links to see here
 
+* Chapter 2 - 
 
-* Ch08
+* Chapter 3 - 
+
+* Chapter 4 - 
+
+* Chapter 5 - 
+
+* Chapter 6 - 
+
+* Chapter 7 - 
+
+* Chapter 8
   * https://cve.mitre.org
   * https://www.first.org/cvss
   * https://bit.ly/PCI-SCAP
