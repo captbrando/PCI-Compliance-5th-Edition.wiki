@@ -1,21 +1,29 @@
 Here's a list of links, by chapter!
 
-* Chapter 1 - _About PCI DSS and This Book_
-  * Just an intro chapter - no links to see here
-
-* Chapter 2 - 
-
-* Chapter 3 - 
-
-* Chapter 4 - 
-
-* Chapter 5 - 
-
-* Chapter 6 - 
-
-* Chapter 7 - 
-
-* Chapter 8
+* Chapter 2:
+  * [Privacy Rights Clearinghouse](www.privacyrights.org/data-breach)
+  * [DataProt](https://dataprot.net/statistics/data-breach-statistics/)
+* Chapter 3:
+  * Brand Security Programs
+    * [American Express](https://amex.co/3toQJX1), E-mail: EIRP@aexp.com
+    * [Discover](https://bit.ly/PCI-Disc), E-mail: DISCCompliance@discover.com
+    * [JCB](https://bit.ly/PCI-JCB)
+    * [MasterCard](https://bit.ly/PCI-MC), E-mail: sdp@mastercard.com
+    * [Visa](https://vi.sa/3PK40CR), E-mail: cisp@visa.com
+* Chapter 4:
+  * [ccsrch](https://bit.ly/PCI-ccsrch) from Adam Caudill
+  * [openDLP](https://bit.ly/PCI-OpenDLP)
+  * [GNU Grep](https://bit.ly/PCI-grep)
+  * [PCI DSS FAQ 1233](https://sforce.co/3zbcKvM)
+* Chapter 5:
+  * [Data Flows Made Easy](https://bit.ly/PCI-DFME)
+  * [RFC1918](https://bit.ly/PCI-1918)
+  * [NIST Platform Checklists](https://bit.ly/PCI-NCP)
+* Chapter 6:
+  * [Passwords are a Losing Battle](http://bit.ly/1avyTmu)
+  * [Finding inactive AD accounts](https://bit.ly/PCI-msft1)
+  * [PCI SSC Truncation Guidance](https://sforce.co/38UYIUz)
+* Chapter 8:
   * https://cve.mitre.org
   * https://www.first.org/cvss
   * https://bit.ly/PCI-SCAP
