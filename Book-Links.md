@@ -63,6 +63,6 @@ Here's a list of links, by chapter!
   * [How Complex Systems Fail](https://how.complexsystems.fail)
 
 * Chapter 20:
-  * https://bit.ly/PCI-HC
+  * [PCI-DSS: Not on health care provider's radar](https://web.archive.org/web/20100720235758/http://www.scmagazineus.com/PCI-DSS-Not-on-health-care-providers-radar/article/138783/)
   * [ISO/IEC 27002:2013](https://www.iso.org/standard/54533.html)
   * [Consumer Attitudes Toward Breaches](https://www.brandenwilliams.com/brwpubs/Consumer%20Attitudes%20Toward%20Breaches_FINAL.pdf)
