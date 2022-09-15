@@ -42,17 +42,17 @@ Here's a list of links, by chapter!
   * [COBIT](https://www.isaca.org/resources/cobit)
   * [ITIL](https://www.itlibrary.org)
 
-* Ch11
+* Chapter 11:
   * https://bit.ly/PCI-CCG
   * https://bit.ly/PCI-VG
   * https://bit.ly/PCI-NSA-CISA
   * Kubes hardening guide link
 
-* Ch15
+* Chapter 15:
   * www.unifiedcompliance.com
   * https://bit.ly/PCI-RACI
 
-* Ch16
+* Chapter 16:
   * tenablesecurity.com
   * qualys.com
   * https://cve.mitre.org/
@@ -60,10 +60,10 @@ Here's a list of links, by chapter!
   * https://osv.dev
   * https://bit.ly/PCI-calc
 
-* Ch18
+* Chapter 18:
   * https://bit.ly/PCI-Fail
 
-* Ch20
+* Chapter 20:
   * https://bit.ly/PCI-HC
   * https://bit.ly/PCI-27002
   * https://brando.ws/PCI-Attitudes
