@@ -3,13 +3,12 @@ Here's a list of links, by chapter!
 * Chapter 2:
   * [Privacy Rights Clearinghouse](www.privacyrights.org/data-breach)
   * [DataProt](https://dataprot.net/statistics/data-breach-statistics/)
-* Chapter 3:
-  * Brand Security Programs
-    * [American Express](https://amex.co/3toQJX1), E-mail: EIRP@aexp.com
-    * [Discover](https://bit.ly/PCI-Disc), E-mail: DISCCompliance@discover.com
-    * [JCB](https://bit.ly/PCI-JCB)
-    * [MasterCard](https://bit.ly/PCI-MC), E-mail: sdp@mastercard.com
-    * [Visa](https://vi.sa/3PK40CR), E-mail: cisp@visa.com
+* Chapter 3 (Brand Security Programs):
+  * [American Express](https://amex.co/3toQJX1), E-mail: EIRP@aexp.com
+  * [Discover](https://bit.ly/PCI-Disc), E-mail: DISCCompliance@discover.com
+  * [JCB](https://bit.ly/PCI-JCB)
+  * [MasterCard](https://bit.ly/PCI-MC), E-mail: sdp@mastercard.com
+  * [Visa](https://vi.sa/3PK40CR), E-mail: cisp@visa.com
 * Chapter 4:
   * [ccsrch](https://bit.ly/PCI-ccsrch) from Adam Caudill
   * [openDLP](https://bit.ly/PCI-OpenDLP)
@@ -24,25 +23,24 @@ Here's a list of links, by chapter!
   * [Finding inactive AD accounts](https://bit.ly/PCI-msft1)
   * [PCI SSC Truncation Guidance](https://sforce.co/38UYIUz)
 * Chapter 8:
-  * https://cve.mitre.org
-  * https://www.first.org/cvss
-  * https://bit.ly/PCI-SCAP
-  * https://nvd.nist.gov
-  * https://bit.ly/PCI-AVG
-  * avast.com
-  * https://www.bsimm.com
-  * https://bit.ly/PCI-OWASP
-  * https://bit.ly/PCI-SANS
-  * https://www.safecode.org/
-  * https://bit.ly/PCI-Nessus
-  * https://bit.ly/PCI-ZED
-  * https://github.com/OWASP/OWASP-WebScarab
-  * https://github.com/neuroo/grabber
-  * http://w3af.org
-  * https://bit.ly/PCI-RAT
-  * https://www.parosproxy.org
-  * https://bit.ly/PCI-COBIT
-  * https://www.itlibrary.org
+  * [CVE MITRE](https://cve.mitre.org)
+  * [CVSS](https://www.first.org/cvss)
+  * [SCAP](https://csrc.nist.gov/projects/security-content-automation-protocol)
+  * [NVD](https://nvd.nist.gov)
+  * [AVG](https://www.avg.com/)
+  * [AVAST](https://avast.com/)
+  * [BSIMM](https://www.bsimm.com)
+  * [OWASP Security by Design](https://wiki.owasp.org/index.php/Security_by_Design_Principles)
+  * [CWE/SANS TOP 25 Most Dangerous Software Errors](https://www.sans.org/top25-software-errors/)
+  * [SAFECode](https://www.safecode.org/)
+  * [Nessus](https://www.tenable.com/products/nessus)
+  * [Zed Attack Proxy Project](https://wiki.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project)
+  * [Web Scarab](https://github.com/OWASP/OWASP-WebScarab)
+  * [W3AF - Web Application Attack and Audit Framework](http://w3af.org)
+  * [ratproxy](https://code.google.com/archive/p/ratproxy/)
+  * [PAROS PROXY](https://www.parosproxy.org)
+  * [COBIT](https://www.isaca.org/resources/cobit)
+  * [ITIL](https://www.itlibrary.org)
 
 * Ch11
   * https://bit.ly/PCI-CCG
