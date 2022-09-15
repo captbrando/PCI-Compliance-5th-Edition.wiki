@@ -43,27 +43,26 @@ Here's a list of links, by chapter!
   * [ITIL](https://www.itlibrary.org)
 
 * Chapter 11:
-  * https://bit.ly/PCI-CCG
-  * https://bit.ly/PCI-VG
-  * https://bit.ly/PCI-NSA-CISA
-  * Kubes hardening guide link
+  * [Cloud Special Interest Group](https://listings.pcisecuritystandards.org/pdfs/PCI_SSC_Cloud_Guidelines_v3.pdf)
+  * [Virtualization SIG](https://listings.pcisecuritystandards.org/documents/Virtualization_InfoSupp_v2.pdf)
+  * [NSA Cybersecurity Advisories & Guidance](https://www.nsa.gov/Press-Room/Cybersecurity-Advisories-Guidance/)
 
 * Chapter 15:
-  * www.unifiedcompliance.com
-  * https://bit.ly/PCI-RACI
+  * [UFC](https://www.unifiedcompliance.com)
+  * [RACI Charts](https://www.teamgantt.com/blog/raci-chart-definition-tips-and-example)
 
 * Chapter 16:
-  * tenablesecurity.com
-  * qualys.com
-  * https://cve.mitre.org/
-  * https://nvd.nist.gov/
-  * https://osv.dev
-  * https://bit.ly/PCI-calc
+  * [Tenable](https://tenablesecurity.com)
+  * [Qualys](https://qualys.com)
+  * [CVE MITRE](https://cve.mitre.org/)
+  * [NVD](https://nvd.nist.gov/)
+  * [OSC](https://osv.dev)
+  * [CVSS Calculator](https://nvd.nist.gov/vuln-metrics/cvss?calculator)
 
 * Chapter 18:
-  * https://bit.ly/PCI-Fail
+  * [How Complex Systems Fail](https://how.complexsystems.fail)
 
 * Chapter 20:
   * https://bit.ly/PCI-HC
-  * https://bit.ly/PCI-27002
-  * https://brando.ws/PCI-Attitudes
+  * [ISO/IEC 27002:2013](https://www.iso.org/standard/54533.html)
+  * [Consumer Attitudes Toward Breaches](https://www.brandenwilliams.com/brwpubs/Consumer%20Attitudes%20Toward%20Breaches_FINAL.pdf)
